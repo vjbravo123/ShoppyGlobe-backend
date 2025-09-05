@@ -9,7 +9,7 @@ It provides REST APIs for **user authentication**, **product management**, and *
 
 ### 1️⃣ Clone the repo
 ```bash
-git clone https://github.com/your-username/shoppyglobe-backend.git
+git clone https://github.com/vjbravo123/ShoppyGlobe-backend.git
 cd shoppyglobe-backend
 ```
 
